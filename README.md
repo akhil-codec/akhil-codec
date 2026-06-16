@@ -1,13 +1,13 @@
-# Hi 👋 I'm Akhil Sebastian
+# Hi, I'm Akhil Sebastian
 
-🎓 B.Tech CSE Student at Government Engineering College Wayanad  
-💻 Full-Stack Developer  
+B.Tech CSE Student at Government Engineering College Wayanad  
+Full-Stack Developer  
 
 Interested in research and development in scalable backend systems, computer vision, and intelligent web applications using Django and PostgreSQL.
 
 ---
 
-## 🛠 Skills
+## Skills
 
 **Frontend**
 - HTML
@@ -30,7 +30,7 @@ Interested in research and development in scalable backend systems, computer vis
 
 ---
 
-## 🚀 Projects
+## Projects
 
 - **Crowd Density Monitoring System**
   - Real-time crowd monitoring using attendee live location.
@@ -40,14 +40,14 @@ Interested in research and development in scalable backend systems, computer vis
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 - Advanced Django
 - YOLOv8 for Computer Vision
 - Android App Development
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 GitHub: https://github.com/akhil-codec
 
