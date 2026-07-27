@@ -52,3 +52,5 @@ Interested in research and development in scalable backend systems, computer vis
 GitHub: https://github.com/akhil-codec
 
 LinkedIn: https://www.linkedin.com/in/akhil-sebastian-337a362ba 
+
+YouTube: https://www.youtube.com/@akhilcodec
